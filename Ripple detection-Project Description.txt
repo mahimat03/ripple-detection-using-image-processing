@@ -1,0 +1,33 @@
+Project Description
+
+This project presents an automated ripple detection framework developed using classical image processing and computer vision techniques. The system is designed to identify ripple patterns in images by analyzing structural and geometric characteristics, without relying on machine learning or deep learning models.
+
+The processing pipeline begins with grayscale conversion and Gaussian smoothing to suppress noise and enhance salient features. Edge information is extracted using the Canny edge detection algorithm, followed by morphological closing operations to reinforce and connect ripple structures. Contour-based analysis is then performed to isolate candidate ripple regions using geometric constraints such as aspect ratio and vertical extent.
+
+For validated ripple contours, a least-squares line fitting approach is applied to estimate ripple orientation and spatial continuity. Detected ripples are subsequently overlaid on the original image, enabling clear visual interpretation and validation of detection results.
+
+The proposed solution emphasizes interpretability, computational efficiency, and robustness, making it well-suited for applications where explainable image analysis, low processing overhead, and minimal data dependency are required.
+
+Key Contributions
+
+Designed a rule-based ripple detection pipeline using classical computer vision techniques
+
+Implemented geometric feature extraction for accurate ripple discrimination
+
+Achieved efficient and explainable detection without training data or AI models
+
+Developed a lightweight and modular Python implementation using OpenCV
+
+Technologies Used
+
+Python
+
+OpenCV
+
+NumPy
+
+Matplotlib
+
+Image Processing
+
+Computer Vision
